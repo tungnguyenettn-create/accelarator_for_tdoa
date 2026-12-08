@@ -1,0 +1,17 @@
+// log1p_q13.mem | width=16b depth=16 | s16 Q2.13 log1p(dt/dt0) LUT [0..15]
+0000
+0CFA
+162E
+2328
+3381
+4650
+5AAA
+6FE3
+7FFF
+7FFF
+7FFF
+7FFF
+7FFF
+7FFF
+7FFF
+7FFF

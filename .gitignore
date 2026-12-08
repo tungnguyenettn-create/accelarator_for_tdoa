@@ -1,0 +1,29 @@
+# Old uncleaned RTL directory & build/vector artifacts
+/rtl/
+
+# Build & generated artifacts inside rtl_commit
+/rtl_commit/obj/
+/rtl_commit/vectors/
+
+# Legacy raw hex dumps & giant stream memories (not needed for RTL/TB)
+*.hex
+/golden_out/
+/mem/racks1_*
+/mem/racks2_*
+/mem/model_f0_tokw4/
+/mem/model_f1_tokw4/
+/mem/model_f2_tokw4/
+/mem/model_f3_tokw4/
+/mem/model_f4_tokw4/
+
+# Superseded pre-RTL walkthrough & verify JSON
+/layer_flow_walkthrough.ipynb
+/int_sim_verify.json
+
+# Python / Jupyter / simulation caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.vcd
+*.fst
+*.log

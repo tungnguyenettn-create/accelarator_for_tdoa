@@ -1,0 +1,10 @@
+// tok_cfg.mem | width=32b depth=9 | s32 config for tok: [in_f, main_f, out_f, w_bits, aq_exp, aq_signed, tail_dims, tail_shift, aq_is_lsq8]
+0000004B
+0000004B
+00000040
+00000004
+FFFFFFF3
+00000001
+00000000
+00000000
+00000000

@@ -1,0 +1,4 @@
+// head_3_bias_q11.mem | width=32b depth=3 | s32 Q4.11 bias for head.3 (3 rows)
+FFFFFF01
+0000012E
+FFFFFEA9
